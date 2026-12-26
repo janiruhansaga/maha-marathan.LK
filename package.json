@@ -1,0 +1,19 @@
+{
+  "name": "maha-marathan-tharagaya",
+  "version": "1.0.0",
+  "description": "මහා මැරතන් තරගය (Maha Marathan Tharagaya) — Sri Lankan Avurudu 3D Village Marathon Racing Game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "npm --prefix server run start",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
