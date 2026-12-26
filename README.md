@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # මහා මැරතන් තරගය | MAHA MARATHAN THARAGAYA 🇱🇰
 
 A 3D Sri Lankan Sinhala & Tamil New Year (*Avurudu*) village marathon racing game built with **Three.js**, **Vite**, **Web Audio API**, and a standalone **Node.js + Socket.IO** online friends multiplayer backend.
@@ -60,3 +61,6 @@ Then build and publish `dist/`:
 npm run build
 ```
 Serve `dist/` on GitHub Pages, Netlify, Cloudflare Pages, or any static host (HTTPS automatically upgrades Socket.IO to secure `wss://`).
+=======
+# maha-marathan.LK
+>>>>>>> d1e01c926bbd419a4f692015421fa730b41efc3f
